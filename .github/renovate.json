@@ -8,7 +8,7 @@
       "fileMatch": [ "(^|/)alpine\\.packages$" ],
       "datasourceTemplate": "repology",
       "versioningTemplate": "loose",
-      "depNameTemplate": "alpine_3_24/{{{pkg}}}",
+      "depNameTemplate": "alpine_3_25/{{{pkg}}}",
       "matchStrings": [
         "(?<pkg>.*?)=(?<currentValue>.*)"
       ]
@@ -16,7 +16,7 @@
   ],
   "packageRules": [
     {
-      "matchPackagePatterns": ["alpine_3_24"],
+      "matchPackagePatterns": ["alpine_3_25"],
       "groupName": "Alpine packages",
       "groupSlug": "alpine"
     },
